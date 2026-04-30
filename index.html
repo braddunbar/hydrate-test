@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+<head>
+<script type='module'>
+  import { h, hydrate } from 'https://esm.sh/preact'
+
+  function Test() {
+    return h('textarea', { defaultValue: 'x' })
+  }
+
+  hydrate(h(Test), document.body)
+</script>
+</head>
+<body><textarea>x</textarea></body>
+</html>
